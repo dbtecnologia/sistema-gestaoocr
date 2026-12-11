@@ -1,5 +1,5 @@
-const SUPABASE_URL = 'https://gozhlkodktqvgojlrbxt.supabase.co';
-const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_Oc4AnG5G3kPxdwXK4zrILw_1LbJG3bo';
+const SUPABASE_URL = 'https://hdxmgcjhqbuxopavbjgx.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_qVB0psNGTWyiSftNUWvtoA_wEwfTihP';
 const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 
 const today = new Date();
